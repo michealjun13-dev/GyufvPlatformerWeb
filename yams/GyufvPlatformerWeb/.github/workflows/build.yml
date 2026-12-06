@@ -4,7 +4,8 @@ name: Build C# WebAssembly Game
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches:
+      - main
 
 jobs:
   build:
