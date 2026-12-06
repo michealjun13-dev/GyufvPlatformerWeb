@@ -1,0 +1,12 @@
+C:\Users\miche\Downloads\GyufvPlatformerWeb\obj\Debug\net8.0\GyufvPlatformerWeb.csproj.AssemblyReference.cache
+C:\Users\miche\Downloads\GyufvPlatformerWeb\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.WebAssembly.HotReload.lib.module.js
+C:\Users\miche\Downloads\GyufvPlatformerWeb\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.WebAssembly.HotReload.BrowserTools.js
+C:\Users\miche\Downloads\GyufvPlatformerWeb\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.WebAssembly.HotReload.BrowserTools.Config.js
+C:\Users\miche\Downloads\GyufvPlatformerWeb\obj\Debug\net8.0\HotReload\browser-tools-key.public.json
+C:\Users\miche\Downloads\GyufvPlatformerWeb\obj\Debug\net8.0\HotReload\browser-tools-key.private.json
+C:\Users\miche\Downloads\GyufvPlatformerWeb\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\miche\Downloads\GyufvPlatformerWeb\obj\Debug\net8.0\GyufvPlatformerWeb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\miche\Downloads\GyufvPlatformerWeb\obj\Debug\net8.0\GyufvPlatformerWeb.AssemblyInfoInputs.cache
+C:\Users\miche\Downloads\GyufvPlatformerWeb\obj\Debug\net8.0\GyufvPlatformerWeb.AssemblyInfo.cs
+C:\Users\miche\Downloads\GyufvPlatformerWeb\obj\Debug\net8.0\GyufvPlatformerWeb.csproj.CoreCompileInputs.cache
+C:\Users\miche\Downloads\GyufvPlatformerWeb\obj\Debug\net8.0\GyufvPlatformerWeb.MvcApplicationPartsAssemblyInfo.cache

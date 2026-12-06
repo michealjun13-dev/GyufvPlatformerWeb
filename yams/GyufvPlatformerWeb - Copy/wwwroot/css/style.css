@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+html, body, #app { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #090914; color: #fff; font-family: Inter, system-ui, Segoe UI, sans-serif; }
+.game-shell { width: 100%; height: 100%; padding: 0; }
+#game-container { position: relative; width: 100%; height: 100%; overflow: hidden; background: #17152b; }
+#game-canvas { display: block; width: 100%; height: 100%; outline: none; }
+.hud { position: absolute; top: 16px; left: 16px; min-width: 245px; padding: 13px 16px; border: 1px solid #ffffff38; border-radius: 12px; background: #090914b8; backdrop-filter: blur(8px); box-shadow: 0 8px 28px #0005; pointer-events: none; }
+.hud-title { font-size: 12px; font-weight: 900; letter-spacing: .16em; color: #ffe36a; margin-bottom: 8px; }
+#level-label { font-size: 19px; font-weight: 800; }
+#world-label { margin-top: 3px; font-size: 13px; color: #c9d5ff; letter-spacing: .08em; }
+#status-label { margin-top: 8px; font-size: 12px; color: #a8f3cf; }
+.controls { position: absolute; right: 16px; top: 16px; display: grid; gap: 5px; padding: 12px 14px; border: 1px solid #ffffff30; border-radius: 12px; background: #090914b8; backdrop-filter: blur(8px); font-size: 11px; color: #e3e6f5; pointer-events: none; }
+.controls strong { color: #ffe36a; letter-spacing: .12em; margin-bottom: 2px; }
+.center-message { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 700; color: white; text-shadow: 0 2px 8px #000; pointer-events: none; }
+.boot { height: 100%; display: grid; place-items: center; color: #fff; }
+@media (max-width: 650px) { .controls { top: auto; bottom: 12px; right: 12px; font-size: 10px; } .hud { top: 12px; left: 12px; } }
